@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Scribd - baixar em PDF",
+  "version": "1.0",
+  "description": "Clica em Baixar > PDF nos links abertos pelo programa baixar.bat.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.scribd.com/document/*",
+        "https://*.scribd.com/doc/*",
+        "https://*.scribd.com/presentation/*"
+      ],
+      "js": ["baixar.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
